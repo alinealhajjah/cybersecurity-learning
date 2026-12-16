@@ -70,10 +70,14 @@ The cybersecurity team implemented a strategy:
 The detection method is to configure source IP address verification on the firewall to check for spoofed IP addresses on the incoming traffic, with an IPS/IDS system to alert and take action.
 
 ### Respond
-_To add._
+For future incidents, the team should first contain the attack by isolating the affected systems and blocking the incoming ICMP traffic, so the rest of the network can keep working. Then the non-critical network services should be taken offline, so the critical ones are not affected.
+
+After that, we should analyze the network logs to find out where the attack came from and how it got through, so we can understand the incident. Lastly, we should update the firewall rules and our response procedures based on what we learned, and communicate it to the IT staff and the employees affected, so everyone knows what happened and what to do next time.
 
 ### Recover
-_To add._
+To recover from an ICMP flood attack, the network services need to be restored to normal. The critical network services should be restored first, and once the flood has stopped, the non-critical services can be brought back online.
+
+Another thing is to have backups and a clear recovery plan, so the team knows which systems to restore first and the network can come back faster. This helps the company return to normal operation quickly and reduce downtime next time.
 
 ---
 
