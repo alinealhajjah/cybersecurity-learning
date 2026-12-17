@@ -2,7 +2,7 @@
 
 ## Overview
 
- I developed a greater understanding of the basics of computing that will support my work as a security analyst. I learned foundational concepts related to understanding operating systems, communicating with the Linux operating system through commands, and querying databases with Structured Query Language (SQL).
+ I developed a greater understanding of the basics of computing that will support my work as a security analyst. I learned foundational concepts related to understanding operating systems, communicating with the Linux operating system through commands, and querying databases with Structured Query Language (SQL).Most of this course was hands on labs.
 
 ---
 
