@@ -2,7 +2,7 @@
 
 ## Overview
 
-_Write a short summary of what this course covers and what you learned._
+ I developed a greater understanding of the basics of computing that will support my work as a security analyst. I learned foundational concepts related to understanding operating systems, communicating with the Linux operating system through commands, and querying databases with Structured Query Language (SQL).
 
 ---
 
@@ -10,19 +10,19 @@ _Write a short summary of what this course covers and what you learned._
 
 ### Operating systems
 
-_Your notes here._
+
 
 ### The Linux architecture
 
-_Your notes here._
+
 
 ### The Bash shell
 
-_Your notes here._
+
 
 ### Authenticating and authorizing users
 
-_Your notes here._
+
 
 ---
 
@@ -30,15 +30,14 @@ _Your notes here._
 
 ### Databases and SQL
 
-_Your notes here._
 
 ### Filtering queries
 
-_Your notes here._
+
 
 ### Joining tables
 
-_Your notes here._
+
 
 ---
 
