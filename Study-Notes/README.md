@@ -4,4 +4,4 @@ This section of my learning repository documents the cybersecurity courses I hav
 
 **These courses are authorized by google and offered through coursera**
 
-**Note**: i won't be adding everything i learned cuz that would be unnecessary, so it will be more of skills i gained, practice exercises i solved while studying  and summaries. 
+**Note**: i won't be adding everything i learned cuz that would be unnecessary, so it will be more of skills i gained, practice exercises i solved , and summaries. 
