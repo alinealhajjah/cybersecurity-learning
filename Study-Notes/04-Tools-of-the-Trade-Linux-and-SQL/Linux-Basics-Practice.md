@@ -6,7 +6,7 @@ The Linux commands I learned and practiced in this course, grouped by what they 
 
 ## Navigating the file system
 
-| Command | What it does | Example |
+| pwd | displays the current directory path on screen |  if you’re in your home directory and your username is analyst, entering pwd returns /home/analyst. |
 |---|---|---|
 | | | |
 
