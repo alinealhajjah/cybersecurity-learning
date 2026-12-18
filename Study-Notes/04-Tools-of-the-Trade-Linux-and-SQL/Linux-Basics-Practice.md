@@ -24,9 +24,19 @@ The Linux commands I learned and practiced in this course, grouped by what they 
 
 ## Searching and filtering
 
+**Filtering** means selecting data that matches a certain condition, such as a file extension or a string of text.
+
 | Command | What it does | Example |
 |---|---|---|
-| | | |
+| `grep` | Searches a file and returns every line that contains a given string. Takes two arguments: the string to search for and the file to search through | `grep OS updates.txt` returns all lines containing `OS`; `grep error time_logs.txt` returns only the lines containing `error` |
+| `\|` (pipe) | Sends the standard output of one command as the standard input of another command | `ls /home/analyst/reports \| grep users` lists only the file and directory names in `reports` that contain `users` |
+| `find` | Searches for files and directories that meet given criteria (name, size, last modified time). The first argument is where to start searching, followed by options for the criteria | `find /home/analyst/projects` searches everything starting at the `projects` directory |
+| `find -name` | Finds names containing a string. Case-sensitive. The string goes in quotes, and `*` is a wildcard for zero or more characters | `find /home/analyst/projects -name "*log*"` matches `log` but not `Log` or `LOG` |
+| `find -iname` | Same as `-name`, but not case-sensitive | `find /home/analyst/projects -iname "*log*"` matches `log`, `Log` and `LOG` |
+| `find -mtime` | Finds files and directories by when they were last modified, in days. `-` means less than, `+` means more than | `find /home/analyst/projects -mtime -3` returns items modified in the past 3 days; `-mtime +1` means more than 1 day ago |
+| `find -mmin` | Same as `-mtime`, but in minutes instead of days | `find /home/analyst/projects -mmin -60` returns items modified in the past 60 minutes |
+
+> **Note:** Piping is a general form of redirection. Use it whenever you want the output of one command to become the input of another, not only for filtering.
 
 ## Managing files and directories
 
