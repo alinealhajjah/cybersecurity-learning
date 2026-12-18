@@ -2,7 +2,7 @@
 
 The Linux commands I learned and practiced in this course, grouped by what they are used for.
 
----
+--- 
 
 ## Navigating the file system
 
