@@ -9,8 +9,7 @@
 ## Linux
 
 ### Operating systems
-
-
+operating systems works as a bridge between the user and the physical computer. we have multiple operating systems like windows and macOS, chrome OS , android , IOS and linux.
 
 ### The Linux architecture
 
