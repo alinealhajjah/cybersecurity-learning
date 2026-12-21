@@ -1,8 +1,17 @@
-# cybersecurity-learning
+# Cybersecurity Learning
 
- My name is Aline alhajjah and i am aspiring to be a cyber security analyst. Privacy and security of networks has become a significant thing is our life, and security cannot be an afterthought.  As someone who will work is the security industry i place high value for teamwork, a strong security posture , time management and programing. I actively work hard and learn how to analyze potential risks, threats and vulnerabilities to ensure people safety in the future. This repository will be a  collection of my cybersecurity learning notes, practical exercises, research, and hands-on labs. 
+My name is Aline Alhajjah, and I am a Computer Science student aspiring to become a cybersecurity analyst. The privacy and security of networks have become a significant part of our lives, and security cannot be an afterthought. As someone who will work in the security industry, I place high value on teamwork, a strong security posture, time management, and programming. I work hard to learn how to analyze potential risks, threats, and vulnerabilities, so that I can help keep people safe in the future.
 
+This repository is a collection of my cybersecurity learning notes, practical exercises, research, and hands-on labs.
 
-Status: In Progress
+## What's Inside
 
- I will continue updating it as I complete additional courses, projects, labs, and independent research.
+| Section | Description |
+|---|---|
+| [Labs](Labs/) | Hands-on lab projects using security tools in my own virtual lab |
+| [Research](Research/) | Research reports on network threats, social engineering, and patch management |
+| [Study Notes](Study-Notes/) | Notes and exercises from the Google Cybersecurity Certificate courses |
+
+## Status: In Progress
+
+I will continue updating this repository as I complete additional courses, projects, labs, and independent research.
