@@ -128,7 +128,6 @@ My role: a security analyst on the IT team, reviewing the IT manager's risk asse
 
 ### My recommendations
 
-_Write 3–5 recommendations, starting with the highest risk._
 
 -
 -
@@ -138,7 +137,3 @@ _Write 3–5 recommendations, starting with the highest risk._
 
 ## 5. What I learned
 
-_Write this in your own words after finishing. For example:_
-- _How I decided whether a control was "in place" when it only partly existed (like the password policy)_
-- _Which single control fixed the most compliance gaps, and why_
-- _How I would explain these risks to someone non-technical_
